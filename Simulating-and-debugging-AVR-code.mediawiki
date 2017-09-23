@@ -3,7 +3,9 @@ It is quite useful to simulate and debug code for an embedded controller, becaus
 * saves write cycles of the program memory
 * speeds up debugging time
 
-There are a number of AVR simulators available (simavr, simulavr, flAVR, the one t
+There are a number of AVR simulators available ([https://github.com/buserror/simavr simavr], [http://git.savannah.nongnu.org/cgit/simulavr.git/ simulavr], [https://sourceforge.net/projects/flavr/ flAVR], [https://sourceforge.net/projects/emulare/ emulare]).  The simulator should support a remote gdb debug session for easy integration with Lazarus's debugger interface.  I tested both simulavr and simavr and eventually settled on simavr because the  simavr.
+
+
 
 Below I describe my route to integrate an AVR simulator with Lazarus for debugging.
 = simavr =

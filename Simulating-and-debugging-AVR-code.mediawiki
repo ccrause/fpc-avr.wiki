@@ -1,0 +1,12 @@
+It is quite useful to simulate and debug code for an embedded controller, because it
+* doesn't require a microcontroller chip and other hardware
+* saves write cycles of the program memory
+* speeds up debugging time
+
+There are a number of AVR simulators available (simavr, simulavr, flAVR, the one t
+
+Below I describe my route to integrate an AVR simulator with Lazarus for debugging.
+= simavr =
+
+
+= Lazarus =

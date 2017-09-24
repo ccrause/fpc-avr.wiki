@@ -17,10 +17,10 @@ To compile and debug a project for the AVR target:
 ** Target processor - avr5 (as appropriate for the target microcontroller)
 * Under IDE Options | Debugger | General set Debugger type to gdbserver and set the Debugger_Remote_Port to the appropriate value (simavr defaults to port 1234).
 
+An instance of the simulator needs to be running before a debug session in Lazarus starts.  One way of achieving this is to start the simulator in a console as follows (project.elf is the compiler binary code in elf format, on Linux the file may not have the .elf extension):
+
+<source>~/simavr/simavr/run_avr -g -m atmega328p -v -f 16000000 -t -v -v project.elf &</source>
 
 
-Below I describe my route to integrate an AVR simulator with Lazarus for debugging.
-= simavr =
+== simavr ==
 
-
-= Lazarus =

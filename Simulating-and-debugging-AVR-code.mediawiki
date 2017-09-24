@@ -4,7 +4,7 @@ It is quite useful to simulate and debug code for an embedded controller, becaus
 * saves write cycles of the program memory
 * speeds up debugging time
 
-There are a number of AVR simulators available ([https://github.com/buserror/simavr simavr], [http://git.savannah.nongnu.org/cgit/simulavr.git/ simulavr], [https://sourceforge.net/projects/flavr/ flAVR], [https://sourceforge.net/projects/emulare/ emulare]).  The simulator should support a remote gdb debug session for easy integration with Lazarus's debugger interface.  I tested both simulavr and simavr and eventually settled on simavr because it seemed more robust than simulavr for the workflow I tested.
+There are a number of AVR simulators available ([https://github.com/buserror/simavr simavr], [http://git.savannah.nongnu.org/cgit/simulavr.git/ simulavr], [https://sourceforge.net/projects/flavr/ flAVR], [https://sourceforge.net/projects/emulare/ emulare]).  The simulator should support a remote gdb debug session for easy integration with Lazarus's debugger interface.  I tested both simulavr and simavr and eventually settled on simavr because it seemed more robust than simulavr for the workflow I tested. Debugging in Lazarus with simulavr would correctly stop at a breakpoint, but then simulavr would crash with a buffer overflow.
 
 == Configuring Lazarus ==
 Lazarus as is currently doesn't work with simavr. Version 1.8.0rc4 and earlier or trunk before r55607 requires a patch [https://bugs.freepascal.org/view.php?id=32130 described here] to fix an out of sequence reply from gdb/simavr.  A further [https://bugs.freepascal.org/view.php?id=32084 patch] is required to disable a check for PID for a remote session.  Rebuild Lazarus.

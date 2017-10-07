@@ -22,4 +22,6 @@ An instance of the simulator needs to be started before a debug session in Lazar
 <source>~/simavr/simavr/run_avr -g -m atmega328p -v -f 16000000 -t -v -v project.elf &</source>
 
 == gdb ==
-Because of memory address translation [https://sourceware.org/bugzilla/show_bug.cgi?id=13519 problems] a [https://sourceware.org/ml/gdb-patches/2016-03/msg00318.html patch] is required in gdb version 7.1 to at least 8.0.  Note that Lazarus relies on async mode, so earlier gdb versions (before at least 6.6) doesn't work well with Lazarus.
+Because of memory address translation [https://sourceware.org/bugzilla/show_bug.cgi?id=13519 problems] a [https://sourceware.org/ml/gdb-patches/2016-03/msg00318.html patch] is required in gdb version 7.1 to at least 8.0.  The following configuration was specified before calling make:
+<source>./configure --target=avr --with-expat --without-python --disable-werror</source>
+Note that Lazarus relies on async mode, so earlier gdb versions (before at least 6.6) doesn't work well with Lazarus.

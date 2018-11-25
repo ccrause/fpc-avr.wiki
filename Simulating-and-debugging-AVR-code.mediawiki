@@ -20,7 +20,7 @@ To compile and debug a project for the AVR target:
 == simavr ==
 An instance of the simulator needs to be started before a debug session in Lazarus starts.  One way of achieving this is to start the simulator in a console as follows (project.elf is the compiler binary code in elf format, on Linux the file may not have the .elf extension):
 <source>~/simavr/simavr/run_avr -g -m atmega328p -v -f 16000000 -t -v -v project.elf &</source>
-Note that the microcontroller name and CPU frequency can also be embedded in the elf file by defining constants in the .mmcu section (see examples/simavrtest/simavrtest.lpr).
+Note that the microcontroller name and CPU frequency can also be embedded in the elf file by defining constants in the .mmcu section (see e.g. [https://github.com/ccrause/fpc-avr/blob/master/src/examples/simavrtest/simavrtest.lpr simavrtest.lpr]).
 
 == gdb ==
 Because of memory address translation [https://sourceware.org/bugzilla/show_bug.cgi?id=13519 problems] a [https://sourceware.org/ml/gdb-patches/2016-03/msg00318.html patch] is required in gdb version 7.1 to at least 8.0.  The following configuration was specified before calling make:

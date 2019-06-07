@@ -23,6 +23,6 @@ An instance of the simulator needs to be started before a debug session in Lazar
 Note that the microcontroller name and CPU frequency can also be embedded in the elf file by defining constants in the .mmcu section (see e.g. [https://github.com/ccrause/fpc-avr/blob/master/src/examples/simavrtest/simavrtest.lpr simavrtest.lpr]).
 
 == gdb ==
-Because of memory address translation [https://sourceware.org/bugzilla/show_bug.cgi?id=13519 problems] a [https://sourceware.org/ml/gdb-patches/2016-03/msg00318.html patch] is required in gdb version 7.1 to at least 8.0.  The following configuration was specified before calling make:
+Because of memory address translation [https://sourceware.org/bugzilla/show_bug.cgi?id=13519 problems] a [https://sourceware.org/ml/gdb-patches/2016-03/msg00318.html patch] is required in gdb version 7.1 to at least 8.1.  The following configuration was specified before calling make:
 <source>./configure --target=avr --with-expat --without-python --disable-werror</source>
 Note that Lazarus relies on async mode, so earlier gdb versions (before at least 6.6) doesn't work well with Lazarus.
